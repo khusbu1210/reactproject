@@ -1,0 +1,40 @@
+.error-container {
+  background: #fff5f5;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  max-width: 500px;
+  margin: 2rem auto;
+}
+
+.error-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.error-title {
+  color: #721c24;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.error-message {
+  color: #721c24;
+  margin-bottom: 1.5rem;
+}
+
+.error-retry-btn {
+  padding: 0.5rem 1.5rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.error-retry-btn:hover {
+  background-color: #c82333;
+}
